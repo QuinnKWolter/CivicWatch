@@ -25,3 +25,8 @@ apps/web/.build-stale-*/
 coverage/
 playwright-report/
 test-results/
+
+# Collected research data, local restricted samples and shareable build artifacts.
+/datasets/claims-corpus/
+
+/scripts/claim-pipeline/__pycache__/

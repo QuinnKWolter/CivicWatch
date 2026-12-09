@@ -24,6 +24,7 @@
     selectedKey?: string | null;
     empty?: [string, string] | null;
     showNeutral?: boolean;
+    neutralLabel?: string;
     onnode?: (node: GraphNode) => void;
     onedge?: (node: GraphNode) => void;
     onmore?: () => void;
@@ -37,6 +38,7 @@
     selectedKey = null,
     empty = null,
     showNeutral = false,
+    neutralLabel = 'Neutral',
     onnode,
     onedge,
     onmore
@@ -207,7 +209,7 @@
   {#if showNeutral}
     <li>
       <svg class="legend-line" viewBox="0 0 30 10" aria-hidden="true"><line class="edge neutral" x1="1" y1="5" x2="29" y2="5" stroke-width="3" /></svg>
-      Neutral
+      {neutralLabel}
     </li>
   {/if}
   <li>Line width = number of posts</li>

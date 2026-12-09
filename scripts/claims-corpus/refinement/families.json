@@ -1,0 +1,294 @@
+[
+  {
+    "family_id": "vaccine_microchips",
+    "topic": "covid_vaccine_health",
+    "label": "Vaccine microchips or tracking devices",
+    "all_patterns": [
+      "vaccin|covid|coronavirus|inoculat",
+      "micro.?chip|nano.?chip|tracking chip|track.{0,25}(shot|vaccin)|(shot|vaccin).{0,25}track"
+    ],
+    "reference_patterns": [
+      "vaccin",
+      "microchip|tracking device"
+    ],
+    "scope_notes": "Presence of a chip/tracking claim; magnetic-ingredient videos are a related but distinct proposition. Do not equate medical sensors with vaccine ingredients."
+  },
+  {
+    "family_id": "vaccine_fertility",
+    "topic": "covid_vaccine_health",
+    "label": "Vaccines and fertility/pregnancy",
+    "all_patterns": [
+      "vaccin|mrna|pfizer|moderna",
+      "fertil|sterili|pregnan|miscarri"
+    ],
+    "reference_patterns": [
+      "vaccin",
+      "fertil|sterili|miscarri"
+    ],
+    "scope_notes": "Broad discovery family only: infertility, miscarriage, pregnancy recommendations and menstrual effects must be distinct assertions."
+  },
+  {
+    "family_id": "vaccine_dna",
+    "topic": "covid_vaccine_health",
+    "label": "Vaccines and DNA/genetic alteration",
+    "all_patterns": [
+      "vaccin|mrna|pfizer|moderna",
+      "\\bdna\\b|genetic code|gene therap|alter.{0,20}genetic"
+    ],
+    "reference_patterns": [
+      "vaccin",
+      "DNA|genetic"
+    ],
+    "scope_notes": "Distinguish altered human DNA from residual DNA, gene-therapy classification and mechanism explanations."
+  },
+  {
+    "family_id": "vaccine_autism",
+    "topic": "covid_vaccine_health",
+    "label": "Vaccines and autism",
+    "all_patterns": [
+      "vaccin|\\bmmr\\b|inoculat",
+      "autis"
+    ],
+    "reference_patterns": [
+      "vaccin",
+      "autis"
+    ],
+    "scope_notes": "Not inherently COVID-specific. Preserve vaccine, population, exposure and causal versus correlational wording."
+  },
+  {
+    "family_id": "vaccine_deaths_vaers",
+    "topic": "covid_vaccine_health",
+    "label": "Vaccine death claims and VAERS",
+    "any_patterns": [
+      "\\bvaers\\b",
+      "vaccin.{0,50}(kill|death|dead|died)",
+      "(kill|death|dead|died).{0,50}vaccin"
+    ],
+    "reference_patterns": [
+      "vaccin|vaers",
+      "kill|death|dead|died"
+    ],
+    "scope_notes": "Reports after vaccination do not establish causality. Genuine individual adverse events and misinterpretations of aggregate reports are separate claims."
+  },
+  {
+    "family_id": "covid_ivermectin",
+    "topic": "covid_vaccine_health",
+    "label": "Ivermectin and COVID treatment",
+    "all_patterns": [
+      "ivermectin"
+    ],
+    "reference_patterns": [
+      "ivermectin"
+    ],
+    "scope_notes": "Mentions, trials, prescriptions, policy and claims about efficacy must be separated. Drug name alone is not a misinformation claim."
+  },
+  {
+    "family_id": "covid_bleach",
+    "topic": "covid_vaccine_health",
+    "label": "Bleach/disinfectant ingestion or injection",
+    "all_patterns": [
+      "bleach|disinfectant",
+      "covid|coronavirus|inject|drink|swallow|ingest"
+    ],
+    "reference_patterns": [
+      "bleach|disinfectant",
+      "coronavirus|covid|inject|drink"
+    ],
+    "scope_notes": "Separate literal treatment assertions from warnings, sarcasm, and reports or criticism of a politician's remarks."
+  },
+  {
+    "family_id": "mask_oxygen",
+    "topic": "covid_vaccine_health",
+    "label": "Masks, oxygen and carbon dioxide",
+    "all_patterns": [
+      "mask",
+      "oxygen|carbon dioxide|hypoxi|hypercapn"
+    ],
+    "reference_patterns": [
+      "mask",
+      "oxygen|carbon dioxide|hypoxi"
+    ],
+    "scope_notes": "Preserve mask type, duration, medical circumstances and asserted physiological effect."
+  },
+  {
+    "family_id": "dominion",
+    "topic": "election_jan6",
+    "label": "Dominion/Smartmatic voting-system claims",
+    "all_patterns": [
+      "\\bdominion\\b|\\bsmartmatic\\b"
+    ],
+    "reference_patterns": [
+      "dominion|smartmatic"
+    ],
+    "scope_notes": "A retrieval family, not one claim. Vote switching, ownership, internet connectivity and defamation proceedings require separate propositions. Dominion can also refer to unrelated organizations."
+  },
+  {
+    "family_id": "dead_voters",
+    "topic": "election_jan6",
+    "label": "Deceased people and voting",
+    "all_patterns": [
+      "\\bdead\\b|\\bdeceased\\b",
+      "vot|ballot"
+    ],
+    "reference_patterns": [
+      "dead|deceased",
+      "vot|ballot"
+    ],
+    "scope_notes": "Distinguish a deceased registration from a ballot cast; preserve state, year and claimed quantity."
+  },
+  {
+    "family_id": "mail_ballot_fraud",
+    "topic": "election_jan6",
+    "label": "Mail/absentee ballots and fraud allegations",
+    "all_patterns": [
+      "mail.?in|absentee|mail ballot",
+      "fraud|rigg|steal|stolen|illeg|fake|dump|harvest"
+    ],
+    "reference_patterns": [
+      "mail|absentee",
+      "fraud|rigg|steal|stolen|illeg|fake|dump"
+    ],
+    "scope_notes": "Broad family; administrative errors, policy preferences and demonstrable fraud are not interchangeable."
+  },
+  {
+    "family_id": "suitcase_ballots",
+    "topic": "election_jan6",
+    "label": "Georgia suitcase/ballot video narrative",
+    "all_patterns": [
+      "suitcase",
+      "ballot|vot|georgia"
+    ],
+    "reference_patterns": [
+      "suitcase",
+      "ballot|vot|georgia"
+    ],
+    "scope_notes": "Match the specific video/location and alleged conduct, not any suitcase or ballot-counting story."
+  },
+  {
+    "family_id": "machines_flipping",
+    "topic": "election_jan6",
+    "label": "Voting machines switching votes",
+    "all_patterns": [
+      "machine|dominion|smartmatic",
+      "vot|ballot",
+      "flip|switch|chang|rigg"
+    ],
+    "reference_patterns": [
+      "machine|dominion",
+      "flip|switch|chang"
+    ],
+    "scope_notes": "State, election year, machine model and actual error versus deliberate manipulation matter."
+  },
+  {
+    "family_id": "jan6_antifa",
+    "topic": "election_jan6",
+    "label": "Antifa/BLM responsibility for January 6",
+    "all_patterns": [
+      "antifa|\\bblm\\b|black lives matter",
+      "capitol|january.? ?6|jan\\.? ?6|insurrection"
+    ],
+    "reference_patterns": [
+      "antifa|black lives matter",
+      "capitol|january|jan. 6|insurrection"
+    ],
+    "scope_notes": "Do not infer endorsement from a comparison between BLM protests and Jan. 6 or from quoting a rebutted accusation."
+  },
+  {
+    "family_id": "jan6_fbi",
+    "topic": "election_jan6",
+    "label": "Federal involvement in January 6",
+    "all_patterns": [
+      "\\bfbi\\b|federal agent|ray epps",
+      "capitol|january.? ?6|jan\\.? ?6|insurrection|epps"
+    ],
+    "reference_patterns": [
+      "FBI|federal agent|Ray Epps",
+      "capitol|january|jan. 6|insurrection|Epps"
+    ],
+    "scope_notes": "Presence of informants, instigation, undercover status and claims about a specific person are different assertions."
+  },
+  {
+    "family_id": "jan6_guard",
+    "topic": "election_jan6",
+    "label": "National Guard and January 6",
+    "all_patterns": [
+      "national guard|nationalguard",
+      "pelosi|january.? ?6|jan\\.? ?6|capitol|insurrection"
+    ],
+    "reference_patterns": [
+      "national guard",
+      "pelosi|january|jan. 6|capitol"
+    ],
+    "scope_notes": "Distinguish requesting, authorizing, commanding and delaying deployment; preserve actor and date."
+  },
+  {
+    "family_id": "blm_paid_protesters",
+    "topic": "blm_civil_rights",
+    "label": "Paid protesters/Soros narratives",
+    "all_patterns": [
+      "soros|paid protest|protestjobs",
+      "protest|riot|black lives|\\bblm\\b|floyd|antifa"
+    ],
+    "reference_patterns": [
+      "soros|paid protest|protestjobs",
+      "protest|riot|black lives|BLM|floyd|antifa"
+    ],
+    "scope_notes": "Distinguish documented organizational grants, reimbursement and an assertion that specific protesters were hired."
+  },
+  {
+    "family_id": "blm_bricks",
+    "topic": "blm_civil_rights",
+    "label": "Bricks staged at protest sites",
+    "all_patterns": [
+      "brick",
+      "protest|riot|antifa|\\bblm\\b|black lives|floyd"
+    ],
+    "reference_patterns": [
+      "brick",
+      "protest|riot|black lives|floyd"
+    ],
+    "scope_notes": "Construction materials at one location cannot substantiate coordinated staging at another. Preserve location and alleged actor."
+  },
+  {
+    "family_id": "floyd_staged",
+    "topic": "blm_civil_rights",
+    "label": "George Floyd death staged/alive narratives",
+    "all_patterns": [
+      "floyd",
+      "alive|staged|hoax|faked?|actor"
+    ],
+    "reference_patterns": [
+      "floyd",
+      "alive|staged|hoax|fake"
+    ],
+    "scope_notes": "Separate claims about the event's authenticity from claims about medical cause of death or criminal history."
+  },
+  {
+    "family_id": "blm_funding",
+    "topic": "blm_civil_rights",
+    "label": "BLM funding/donation narratives",
+    "all_patterns": [
+      "black lives matter|\\bblm\\b",
+      "donat|fund|actblue|money"
+    ],
+    "reference_patterns": [
+      "black lives matter|\\bBLM\\b",
+      "donat|fund|ActBlue|money"
+    ],
+    "scope_notes": "Preserve legal entity, donation recipient, amount, date and mechanism. The movement is not identical to a named foundation."
+  },
+  {
+    "family_id": "defund_police",
+    "topic": "blm_civil_rights",
+    "label": "Defund-the-police attribution and policy",
+    "all_patterns": [
+      "defund",
+      "police"
+    ],
+    "reference_patterns": [
+      "defund",
+      "police"
+    ],
+    "scope_notes": "A policy preference is not inherently misinformation. Checkable claims often concern who endorsed a policy or what a budget change did."
+  }
+]

@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "start:local": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\start-civicwatch.ps1",
+    "start:local": "node ./scripts/start-local.mjs",
     "start:local:windows": "powershell -NoProfile -ExecutionPolicy Bypass -File .\\scripts\\start-civicwatch.ps1",
     "start:local:bash": "bash ./scripts/start-local.sh",
     "start:local:linux": "bash ./scripts/start-local.sh",

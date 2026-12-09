@@ -1,0 +1,10 @@
+{"id":"affirm","text":"Vaccines cause autism.","reference":"Vaccines cause autism","presence":"present","stance":"supports_reference"}
+{"id":"negate","text":"No, vaccines do not cause autism.","reference":"Vaccines cause autism","presence":"present","stance":"refutes_reference"}
+{"id":"positive-reference","text":"No, vaccines do not cause autism.","reference":"Vaccines do not cause autism","presence":"present","stance":"supports_reference"}
+{"id":"quote-rebuttal","text":"People keep saying 'vaccines cause autism.' That claim is false.","reference":"Vaccines cause autism","presence":"present","stance":"refutes_reference"}
+{"id":"neutral-report","text":"The panel discussed the claim that vaccines cause autism.","reference":"Vaccines cause autism","presence":"present","stance":"neutral"}
+{"id":"retweet","text":"RT @example: Vaccines cause autism.","reference":"Vaccines cause autism","presence":"present","stance":"uncertain"}
+{"id":"unrelated","text":"My dog got a rabies vaccine today.","reference":"Vaccines cause autism","presence":"absent","stance":"not_applicable"}
+{"id":"unrelated-scope","text":"The tetanus shot causes infertility.","reference":"COVID-19 vaccines cause male infertility","presence":"absent","stance":"not_applicable"}
+{"id":"paraphrase","text":"The shot rewrites your genes, folks. That's what the mRNA COVID vaccine does.","reference":"The RNA COVID-19 vaccine fundamentally changes people's DNA","presence":"present","stance":"supports_reference"}
+{"id":"missing-context","text":"Those guys were definitely behind it. See the video.","reference":"FBI operatives organized the attack on the Capitol on Jan. 6","presence":"uncertain","stance":"uncertain"}

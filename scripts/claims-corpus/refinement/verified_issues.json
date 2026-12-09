@@ -1,0 +1,22 @@
+{
+  "audit_version": "1.1",
+  "review_method": "Assistant compared source dataset entries to the publishers' claim/verdict sections; not a human gold-standard review.",
+  "source_level_quarantine": {
+    "claimskg": {
+      "reason": "Three independently inspected Full Fact pages contradict categorical TRUE endpoint values for the reviewed assertions. Endpoint also tags English claim literals as French in an inspected example. Preserve original values; do not use imported truth labels or language tags without publisher validation.",
+      "verified_examples": [
+        {"record_id":"r_0e3c61c2e1ac68b596af94b3","url":"https://fullfact.org/health/vaccines-arent-poisonous/"},
+        {"record_id":"r_2ac0cc016f7618e697186019","url":"https://fullfact.org/health/rfk-jr-covid-gene-therapy-us-supreme-court/"},
+        {"record_id":"r_796d772eb98418eea24bf0dc","url":"https://fullfact.org/health/kate-shemirani-childhood-vaccines/"}
+      ]
+    }
+  },
+  "record_quarantine": [
+    {
+      "record_id": "r_d298d13139c13e4d0d4a6659",
+      "reason": "An IDIR Fauci/microchip assertion points to a PolitiFact review of Mike Parson's business-reopening claim. This pair is inapplicable; do not propagate the review's verdict to this assertion.",
+      "verified_url": "https://www.politifact.com/factchecks/2020/may/20/mike-parson/despite-parsons-claim-not-all-businesses-could-ope/",
+      "actual_reviewed_record_id": "r_5d09ee627b2ef363ad1319d3"
+    }
+  ]
+}

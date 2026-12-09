@@ -1,0 +1,5 @@
+{"id":"kennedy","submitted":"RFK is a Kennedy","reviewed":"John F Kennedy said something before he died","relevance":"irrelevant"}
+{"id":"inverse","submitted":"Vaccines do not cause autism","reviewed":"Vaccinations cause autism","relevance":"relevant","polarity":"inverse"}
+{"id":"same","submitted":"COVID vaccines contain tracking microchips","reviewed":"Tracking chips are an ingredient of COVID-19 vaccines","relevance":"relevant","polarity":"same"}
+{"id":"scope","submitted":"Voting by mail causes widespread fraud in the U.S.","reviewed":"Over 1,000 mail ballots were found in a California dumpster","relevance":"irrelevant"}
+{"id":"underspecified","submitted":"Did officials reject it?","reviewed":"Nancy Pelosi rejected a request for 10,000 National Guardsmen","relevance":"uncertain"}

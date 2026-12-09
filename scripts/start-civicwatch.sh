@@ -133,8 +133,8 @@ export PUBLIC_API_BASE_URL="${PUBLIC_API_BASE_URL:-$API_BASE_URL}"
 export WEB_HOST="${WEB_HOST:-127.0.0.1}"
 export WEB_PORT="${WEB_PORT:-3000}"
 
-data_dir="$repo_root/.postgres-data"
-log_dir="$repo_root/.postgres-log"
+data_dir="${CIVICWATCH_POSTGRES_DATA_DIR:-$repo_root/.postgres-data}"
+log_dir="${CIVICWATCH_POSTGRES_LOG_DIR:-$repo_root/.postgres-log}"
 
 start_local_postgres=false
 if [[ "$skip_db_start" == false ]]; then

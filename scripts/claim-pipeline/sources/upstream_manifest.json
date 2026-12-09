@@ -1,0 +1,990 @@
+[
+  {
+    "source": "avaaz",
+    "file": "upstream/avaaz/anti_protest.html",
+    "url": "https://secure.avaaz.org/campaign/en/anti_protest_disinformation/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:06:16.547861+00:00",
+    "status": "downloaded",
+    "bytes": 96357,
+    "sha256": "58f8dae4cd3f60110e1769284b5c50d461df64cd14ce472b90094959f1b67705"
+  },
+  {
+    "source": "averitec",
+    "file": "upstream/averitec/LICENSE_CARD.md",
+    "url": "https://huggingface.co/chenxwh/AVeriTeC/raw/main/README.md",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:16.409844+00:00",
+    "status": "downloaded",
+    "bytes": 10077,
+    "sha256": "e8449b4d8dedaf3c1731d533e5f5e23fec6cd44c0456c5cde3cbd6863853a3b1"
+  },
+  {
+    "source": "averitec",
+    "file": "upstream/averitec/README.md",
+    "url": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/README.md",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:15.455596+00:00",
+    "status": "downloaded",
+    "bytes": 4771,
+    "sha256": "8e1f5bff76c14672de04987fcaa6a0fcecfbb493f4c2b6c8f1c3443d91989fe5"
+  },
+  {
+    "source": "averitec",
+    "file": "upstream/averitec/data/dev.json",
+    "url": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/data/dev.json",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.458628+00:00",
+    "status": "downloaded",
+    "bytes": 1785475,
+    "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300"
+  },
+  {
+    "source": "averitec",
+    "file": "upstream/averitec/data/train.json",
+    "url": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/data/train.json",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.460076+00:00",
+    "status": "downloaded",
+    "bytes": 10184813,
+    "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c"
+  },
+  {
+    "source": "claimskg",
+    "file": "upstream/claimskg/site.html",
+    "url": "https://data.gesis.org/claimskg/site/",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:17.109809+00:00",
+    "status": "downloaded",
+    "bytes": 68964,
+    "sha256": "b5cc8bc982050a725cfe0098be0e91e174cbf119e090e6ae29ce1f3eac6c7ca3"
+  },
+  {
+    "source": "claimskg",
+    "file": "upstream/claimskg/topic_query.json",
+    "url": "https://data.gesis.org/claimskg/sparql?query=PREFIX+schema%3A+%3Chttp%3A%2F%2Fschema.org%2F%3E+SELECT+%3Ftext+%3Freviewurl+%3Frating+%3Fdate+WHERE+%7B+%3Fc+a+schema%3ACreativeWork%3B+schema%3Atext+%3Ftext.+FILTER%28regex%28str%28%3Ftext%29%2C+%22covid%7Cvaccin%7Ccoronavirus%7Cblack+lives+matter%7Cgeorge+floyd%7Cbreonna+taylor%7Cjacob+blake%7Cchauvin%7Ccivil+rights%7Cvoting+rights%7Cracial%7Cpolice+brutality%7Cpolice+shooting%7Cdefund%7Cantifa%7Celection%7Cballot%7Cvoter%7Cvoting%7Ccapitol%7Cjanuary+6%7Cinsurrection%7Cautism%7Cmrna%7Cpfizer%7Cmoderna%7Civermectin%7Chydroxychloroquine%7Chealth%7Cmedical%7Ccancer%7Cdiabet%7Cabortion%7Cpregnan%7Cfertility%7Cdisease%7Cvirus%7Chospital%7Cmedic%7Cfluoride%7Cpandemic%22%2C+%22i%22%29%29+%3Fr+schema%3AitemReviewed+%3Fc%3B+schema%3Aurl+%3Freviewurl.+OPTIONAL+%7B%3Fr+schema%3AdatePublished+%3Fdate%7D+OPTIONAL+%7B%3Fr+schema%3AreviewRating+%3Frt.+%3Frt+schema%3AalternateName+%3Frating%7D+%7D+LIMIT+100000&format=application%2Fsparql-results%2Bjson",
+    "status": "downloaded",
+    "role": "data",
+    "bytes": 2650764,
+    "sha256": "4580efd3be873ae64f2f8187d740110582f449351bc24e1f0d98c5bafa8cfdad",
+    "retrieved_at": "2026-11-11T02:12:13.251137+00:00"
+  },
+  {
+    "source": "covidfact",
+    "file": "upstream/covidfact/COVIDFACT_dataset.jsonl",
+    "url": "https://raw.githubusercontent.com/asaakyan/covidfact/ceeb613cde5a6c19dea4f2c165654e510ff52b10/COVIDFACT_dataset.jsonl",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.550953+00:00",
+    "status": "downloaded",
+    "bytes": 3117249,
+    "sha256": "9d4974209ffc872566111ce7ed2fbd422245c3dba2a5ec30de61af38f061c7e3"
+  },
+  {
+    "source": "covidfact",
+    "file": "upstream/covidfact/README.md",
+    "url": "https://raw.githubusercontent.com/asaakyan/covidfact/ceeb613cde5a6c19dea4f2c165654e510ff52b10/README.md",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:15.627878+00:00",
+    "status": "downloaded",
+    "bytes": 5278,
+    "sha256": "fec8918393d33c31b89a068a1783c8c24a66434891073704df32d640296cedd0"
+  },
+  {
+    "source": "datacommons",
+    "file": "upstream/datacommons/claimreview.json",
+    "url": "https://storage.googleapis.com/datacommons-feeds/factcheck/latest/data.json",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.433163+00:00",
+    "status": "downloaded",
+    "bytes": 208218466,
+    "sha256": "f7570b81c4280ccf50eccb5a0ff90fb7890185f94fd79a1c8c597f1168af547a"
+  },
+  {
+    "source": "datacommons",
+    "file": "upstream/datacommons/download.html",
+    "url": "https://www.datacommons.org/factcheck/download",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:16.481402+00:00",
+    "status": "downloaded",
+    "bytes": 150210,
+    "sha256": "d8ca44c595ee00e450ddda138b353c45a3a9dc323144bd9b1030add9843ecb59"
+  },
+  {
+    "source": "electionrumors2022",
+    "file": "upstream/electionrumors2022/rumors_table_to_release.csv",
+    "url": "https://zenodo.org/api/records/12019800/files/rumors_table_to_release.csv/content",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:17.775596+00:00",
+    "status": "downloaded",
+    "bytes": 30492,
+    "sha256": "c45e22e0c0370ebdef217af791d41359e7fb6df14a1e2007011cc7c1b718ad98"
+  },
+  {
+    "source": "factcheck_blm",
+    "file": "upstream/factcheck_blm/archive.html",
+    "url": "https://www.factcheck.org/issue/black-lives-matter/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:06:17.085241+00:00",
+    "status": "downloaded",
+    "bytes": 74131,
+    "sha256": "67ff46c3598c1af31a1a547817ba3cfedcee75a70e8819930668a4bfd3caca32"
+  },
+  {
+    "source": "factcheck_insights",
+    "file": "upstream/factcheck_insights/access.html",
+    "url": "https://www.factcheckinsights.org/download",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:17.607162+00:00",
+    "status": "downloaded",
+    "bytes": 50683,
+    "sha256": "64e29f8b28c0217b245066f0c0ebd199bee10803a8d10b34d04074096371d399"
+  },
+  {
+    "source": "fakecovid",
+    "file": "upstream/fakecovid/LICENSE",
+    "url": "https://raw.githubusercontent.com/Gautamshahi/FakeCovid/1ea1b21d4a0eb387f9faeb738c8fe84c5930b786/LICENSE",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:15.487519+00:00",
+    "status": "downloaded",
+    "bytes": 7048,
+    "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+    "source": "fakecovid",
+    "file": "upstream/fakecovid/README.md",
+    "url": "https://raw.githubusercontent.com/Gautamshahi/FakeCovid/1ea1b21d4a0eb387f9faeb738c8fe84c5930b786/README.md",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:15.512850+00:00",
+    "status": "downloaded",
+    "bytes": 1593,
+    "sha256": "5043491e819547b8b053e945aa8aad606a04a191ebe5421fa5e658b06d0b45aa"
+  },
+  {
+    "source": "fakecovid",
+    "file": "upstream/fakecovid/data/FakeCovid_July2020.csv",
+    "url": "https://raw.githubusercontent.com/Gautamshahi/FakeCovid/1ea1b21d4a0eb387f9faeb738c8fe84c5930b786/data/FakeCovid_July2020.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.525285+00:00",
+    "status": "downloaded",
+    "bytes": 55052518,
+    "sha256": "d8b32bc2e908c8467399710ba03d29c109fcd03f8e6062e278460e651e2b6136"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/LICENSE",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/LICENSE",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:14.865810+00:00",
+    "status": "downloaded",
+    "bytes": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/README.md",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/README.md",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:14.866595+00:00",
+    "status": "downloaded",
+    "bytes": 9472,
+    "sha256": "a7dffb23e265fcfd55fa74d994c01ca72135f7a8aab8e27b7a35ebb25317b728"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/claim_debunking/JohnHopkinsMedicine.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/claim_debunking/JohnHopkinsMedicine.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:14.867935+00:00",
+    "status": "downloaded",
+    "bytes": 18141,
+    "sha256": "f9d0b23978b863346934a53917ac5ec5a56073f848776706f8822dd20659e213"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/claim_debunking/NewsGuard.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/claim_debunking/NewsGuard.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:14.867829+00:00",
+    "status": "downloaded",
+    "bytes": 21248,
+    "sha256": "eb089594fe576e8c297f27c3d21745a8460f7a3927d642b78faf279bd3d75ec6"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/claim_debunking/Politifact.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/claim_debunking/Politifact.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:14.869186+00:00",
+    "status": "downloaded",
+    "bytes": 144036,
+    "sha256": "3375e721fc555151b133062ad3e93dee41eb4c719e87f79297381b25b1cefb91"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/claim_debunking/Poynter.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/claim_debunking/Poynter.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:14.870411+00:00",
+    "status": "downloaded",
+    "bytes": 1756471,
+    "sha256": "88572fd0e0b7c60ff06b4402c215d1998b4f577e103b86bcb08a41e1aa7395f1"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/fact_only/CDC_facts.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/fact_only/CDC_facts.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.019535+00:00",
+    "status": "downloaded",
+    "bytes": 17195,
+    "sha256": "7d3ff0e3f7e4bacec54048ed109a6329a5e96547d1f5094e329c3d91400fff80"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/fact_only/WHO_facts.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/fact_only/WHO_facts.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.020105+00:00",
+    "status": "downloaded",
+    "bytes": 19560,
+    "sha256": "f2281c30c21d96bdf3269b842ebfe585d42f9d8bee7d72df37821b243163cfd6"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/fact_only/World_Vision_facts.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/fact_only/World_Vision_facts.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.033478+00:00",
+    "status": "downloaded",
+    "bytes": 17361,
+    "sha256": "e624ac204911a208ee7ce381712b4def1d6ca0f3f86f4fcf11ede0859d4bf081"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/CDC_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/CDC_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.052714+00:00",
+    "status": "downloaded",
+    "bytes": 107995,
+    "sha256": "6232cc97b4c455a65ae4b49f389cc0202a38d1e7d3193bae640bf72e5c17f0db"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/CNN_QA_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/CNN_QA_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.061567+00:00",
+    "status": "downloaded",
+    "bytes": 23876,
+    "sha256": "7eb4cb1771a7d740a25827500ee7c78d7659051e8a7da264b762837dd7e3f347"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/Coronavirus_Gov_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/Coronavirus_Gov_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.110741+00:00",
+    "status": "downloaded",
+    "bytes": 58058,
+    "sha256": "a3797cb0d2da43bca269a28c3d5c8772ce210c0695690d93915e336b60baaf2c"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/Covid19_factcheck_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/Covid19_factcheck_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.112453+00:00",
+    "status": "downloaded",
+    "bytes": 23097,
+    "sha256": "30acff9c06c5d011f1b94987864a550e89333075900f5e2053180f1a37e23a1b"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/Doctors_without_border_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/Doctors_without_border_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.114098+00:00",
+    "status": "downloaded",
+    "bytes": 20062,
+    "sha256": "38235c3e94e02c2c437b0ae507a47986538bbc168a842f2cdd1a63b81e2cf3d8"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/ECDC_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/ECDC_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.144635+00:00",
+    "status": "downloaded",
+    "bytes": 32181,
+    "sha256": "7a5f47e3e78fdd6d3f397dbfa421185584ff3fc7c474634e314fd69aaf43910d"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/FDA_QA_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/FDA_QA_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.149483+00:00",
+    "status": "downloaded",
+    "bytes": 24638,
+    "sha256": "7289e55c1bf393ddb8e5f8c73ff1155774187a7487767e624a7ef1325449a968"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/FEMA_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/FEMA_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.170355+00:00",
+    "status": "downloaded",
+    "bytes": 21733,
+    "sha256": "076ccf7329ff753f70c7647d5e46ead2728d74639ace8f49f0c2d7f7a9a80010"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/Global_Health_Now_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/Global_Health_Now_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.202534+00:00",
+    "status": "downloaded",
+    "bytes": 43364,
+    "sha256": "b6270ee14364c2490720d62b17981b80141e5dfc3e7241dbd8ba516f3b9f542b"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/IDPH_QA_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/IDPH_QA_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.230278+00:00",
+    "status": "downloaded",
+    "bytes": 19595,
+    "sha256": "92a5852f296f188de8816c9db4c46c1b2d24d2dace825f004ad1f1b2b8257153"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/John_Hopkins_QA_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/John_Hopkins_QA_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.240926+00:00",
+    "status": "downloaded",
+    "bytes": 18960,
+    "sha256": "02397b7d4523820e6f1c35aed62b48ca4cbdb6cb6a8907705052b98bc163460c"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/NYT_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/NYT_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.248442+00:00",
+    "status": "downloaded",
+    "bytes": 65348,
+    "sha256": "65e6a4ea07e2bdc38ffd60ef8c920499fcde8393f9cf3769f49ac4cdf83ff73d"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/UN_QA_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/UN_QA_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.267254+00:00",
+    "status": "downloaded",
+    "bytes": 20560,
+    "sha256": "7f43ca1aec5573432c307072a723e7ff07066125d01ec97954b4bf87e9f571d8"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/WHO_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/WHO_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.280978+00:00",
+    "status": "downloaded",
+    "bytes": 122284,
+    "sha256": "7fce188771b45166ee44966a84ff22f9bc19e43537ebe73658e5df69c591c90b"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/WJLA_QA_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/WJLA_QA_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.288086+00:00",
+    "status": "downloaded",
+    "bytes": 19521,
+    "sha256": "57121b5021d7a49d2e43b23bbba881693ad29328b357b1046ee559387571134c"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/Washington_Post_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/Washington_Post_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.354906+00:00",
+    "status": "downloaded",
+    "bytes": 35747,
+    "sha256": "c5370a4f719856bd8b0eddf2296f36c78523ec03a1f2ce4ad83d2b7c46bc7a32"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_answer/World_Vision_QA.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_answer/World_Vision_QA.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.360221+00:00",
+    "status": "downloaded",
+    "bytes": 24809,
+    "sha256": "0576d7724bdd25ec923c57ef595a5d68a625fdd49362b71f1091b371cf7fed6b"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_only/Bing_Question_Only_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_only/Bing_Question_Only_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.361821+00:00",
+    "status": "downloaded",
+    "bytes": 18498,
+    "sha256": "96bf5b6fa2ffa34bbd5a5154354a1c501245cfba27ed2935de58458f76e037e1"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_only/KeywordTool_Question_Only_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_only/KeywordTool_Question_Only_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.375638+00:00",
+    "status": "downloaded",
+    "bytes": 24680,
+    "sha256": "fadf5be199336b66aae413978cd310d56c30f5a0304651c41a9cb94fbe78f45b"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_only/Quora_Question_Only_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_only/Quora_Question_Only_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.395783+00:00",
+    "status": "downloaded",
+    "bytes": 58786,
+    "sha256": "0438c348b5021a1791f8f3037a4ba5b829ee7926dfb8494d4de63eab2cf9c3ff"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_only/YahooAnswers_Question_Only_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_only/YahooAnswers_Question_Only_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.413315+00:00",
+    "status": "downloaded",
+    "bytes": 18941,
+    "sha256": "828fb4ff3b761b63e943d3fb28137e26e2595a5f34f09f8ea61712cd1edd34c4"
+  },
+  {
+    "source": "idir",
+    "file": "upstream/idir/fact_dataset/question_only/Yahoo_Question_Only_paper.xlsx",
+    "url": "https://raw.githubusercontent.com/idirlab/covid19data/32c3df1f868f336491a3892436e89578144b6b0e/fact_dataset/question_only/Yahoo_Question_Only_paper.xlsx",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.451945+00:00",
+    "status": "downloaded",
+    "bytes": 19357,
+    "sha256": "5051783d5052fae6c153a29be94f041f6ebbf1f4d6bc6368302765304385c72a"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/2947a7dbbee346b719c8.html",
+    "url": "https://www.factcheck.org/2020/05/viral-photos-dont-show-minneapolis-officer-in-floyd-case/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.254735+00:00",
+    "status": "downloaded",
+    "bytes": 88339,
+    "sha256": "d57c57e999abc8336fd4759b5a88b5184964de400b37a7feeb81274065cfe6c9"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/2bd24c2174d68f6dbae1.html",
+    "url": "https://www.factcheck.org/2020/08/trump-retweets-dated-racially-charged-post/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.257518+00:00",
+    "status": "downloaded",
+    "bytes": 80532,
+    "sha256": "e18591f30f4b2070f2a7aff3369b45b31001c4b2f57b28ad6bffa32a598978b1"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/3019e31c59b022bd42da.html",
+    "url": "https://www.factcheck.org/2020/05/baseless-conspiracy-theory-claims-floyd-case-was-staged/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.254023+00:00",
+    "status": "downloaded",
+    "bytes": 88420,
+    "sha256": "9fb810ea01ca46495c737f358539ec16bbd327bd14534242907c9c2990b580a5"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/337bd817ed67837d53fb.html",
+    "url": "https://www.snopes.com/fact-check/pallets-of-bricks-protest-sites/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.250369+00:00",
+    "status": "downloaded",
+    "bytes": 693743,
+    "sha256": "0c59f6cf4d47d8d82f6aec0beaa9d89e9e9351b14973386f37d013e2e3887be9"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/351ec32051ee56e8b315.html",
+    "url": "https://www.reuters.com/article/uk-factcheck-white-house-protesters-brok/fact-checkvideodoes-not-show-protestersbreakinginto-the-white-house-idUSKBN23B29Y",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.254178+00:00",
+    "status": "failed",
+    "error": "401 Client Error: HTTP Forbidden for url: https://www.reuters.com/article/uk-factcheck-white-house-protesters-brok/fact-checkvideodoes-not-show-protestersbreakinginto-the-white-house-idUSKBN23B29Y"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/37bdb41813af17a1f839.html",
+    "url": "https://www.politifact.com/factchecks/2020/jun/03/blog-posting/fact-checking-theories-about-bricks-and-black-live/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.250640+00:00",
+    "status": "downloaded",
+    "bytes": 563311,
+    "sha256": "185b60de58c818d0ea64b6694c639ddd2a201fecb631c9110f9f1af3ae14b2bc"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/3906e42e7be2118c46b9.html",
+    "url": "https://www.factcheck.org/2022/04/mccormicks-denouncement-of-structural-bigotry-not-an-endorsement-of-blm/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.256866+00:00",
+    "status": "downloaded",
+    "bytes": 90499,
+    "sha256": "cb98a9ad41c052593494a984ce4a6ad732146e837039d124ac8f34d636fd8038"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/5b4c61369ec1d0fe43ca.html",
+    "url": "https://www.factcheck.org/2020/09/viral-post-falsely-attributed-to-golfer-bubba-watson/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.257398+00:00",
+    "status": "downloaded",
+    "bytes": 81508,
+    "sha256": "3150bddc0edc37fb2354f495550082d29235b935ec0fe1ba3603305ef1337149"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/5e22a85d93eea0caa819.html",
+    "url": "https://www.snopes.com/fact-check/black-lives-matter-hoax/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.255121+00:00",
+    "status": "downloaded",
+    "bytes": 669168,
+    "sha256": "99f7ea0d9fd194d48e6bbfb7b00db7cf4ef2ee4b2569d7b39e80c0e2d14e3175"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/63ed8f86c152f2981e12.html",
+    "url": "https://www.factcheck.org/2021/03/senator-johnson-distorts-report-on-violence-in-defense-of-his-remarks-on-blm-antifa/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.257085+00:00",
+    "status": "downloaded",
+    "bytes": 88006,
+    "sha256": "c5aeb6acfc21c6cf95f4c0b61306f044ea6abe183ca8d0bac42465b45f7f3094"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/677b248ac9b12fb3896b.html",
+    "url": "https://www.snopes.com/fact-check/antifa-hoax-tweet/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.253757+00:00",
+    "status": "downloaded",
+    "bytes": 669875,
+    "sha256": "0f9c902e3ef8d3db8d80ac305adcd121cbb161772b53b142bd930c7da3d11b59"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/6a0ca1d6ad7b9f5ae2de.html",
+    "url": "https://www.factcheck.org/2023/03/diversity-programs-supported-by-svb-wrongly-labeled-as-donations-to-blm/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.256575+00:00",
+    "status": "downloaded",
+    "bytes": 100477,
+    "sha256": "4523dd547a8f99b539ad4993af89bd148d506d3ab111a7336985ee5b941ac06b"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/6dc4ebeee809b7a9a855.html",
+    "url": "https://www.politifact.com/factchecks/2020/may/30/viral-image/video-clips-show-ohio-statehouse-not-white-house/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.254098+00:00",
+    "status": "downloaded",
+    "bytes": 551947,
+    "sha256": "c9e981c8c49b996c92fc1e44b9890b34e1f79ce9de8d16515bd089c6290a7957"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/702e6ee53030b619eb0b.html",
+    "url": "https://www.politifact.com/factchecks/2020/jun/01/candace-owens/no-soros-and-foundation-do-not-pay-people-protest/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.253342+00:00",
+    "status": "downloaded",
+    "bytes": 556846,
+    "sha256": "59e7c013be25840d449407057517ddbfc17194600d0515d9ade613f812f58723"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/76116159782fac843d0c.html",
+    "url": "https://www.reuters.com/article/uk-factcheck-protestjobs/fact-check-satirical-website-protestjobs-com-taken-seriously-idUSKBN23A32M",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.250014+00:00",
+    "status": "failed",
+    "error": "401 Client Error: HTTP Forbidden for url: https://www.reuters.com/article/uk-factcheck-protestjobs/fact-check-satirical-website-protestjobs-com-taken-seriously-idUSKBN23A32M"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/84a888928de2ab07b820.html",
+    "url": "https://www.politifact.com/factchecks/2021/jan/05/donald-trump/does-mike-pence-have-power-reject-electoral-colleg/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.255950+00:00",
+    "status": "downloaded",
+    "bytes": 559383,
+    "sha256": "84fe29e86f794b9c3dc37f6375159fd1e09ef41e2912eb883f0102089ac401f4"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/87c6f68f487b4502883c.html",
+    "url": "https://leadstories.com/hoax-alert/2020/06/fact-check-vietnam-memorial-not-defaced-during-protests-and-rioting-following-george-floyds-death.html",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.255200+00:00",
+    "status": "downloaded",
+    "bytes": 109008,
+    "sha256": "427b10c04e179662c5201d4ea0ce4487212ab35b59af4809c64997ea0bd9a92a"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/8eb84bc2cce628cdb810.html",
+    "url": "http://www.politifact.com/factchecks/list/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.256507+00:00",
+    "status": "downloaded",
+    "bytes": 508408,
+    "sha256": "a5d830089f8873adcaaa9622db4bc7b56dc53c14c1688ef4c7291f0d88e6bc43"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/9c3a40c9bad6174d03c9.html",
+    "url": "https://www.factcheck.org/2020/09/mcdonalds-and-the-american-flag/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.257333+00:00",
+    "status": "downloaded",
+    "bytes": 79264,
+    "sha256": "fe219593432531046c16f6b921955778aac7ca78e08ecb53fe7ce1c3e9ee22da"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/9df58cdd14351aadb277.html",
+    "url": "https://leadstories.com/hoax-alert/2020/06/fact-check-george-floyd-is-not-alive-and-no-evidence-video-of-his-death-was-not-faked.html",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.252983+00:00",
+    "status": "downloaded",
+    "bytes": 119110,
+    "sha256": "cedca6eb91cf44b23e27c5bb0fd324a56950f673a47b74f3cd800ae62d0c86b1"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/9f3407f27e0689005e2a.html",
+    "url": "https://www.factcheck.org/2020/11/posts-misinterpret-video-of-north-carolina-voter-rally/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.257163+00:00",
+    "status": "downloaded",
+    "bytes": 84344,
+    "sha256": "81d6f20fcfe9788ed0f7687180603fc373c4f508cb3e1575f4bfddc307d101ff"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/b51a7d860f5196532c2f.html",
+    "url": "https://www.factcheck.org/2022/05/misleading-late-attack-on-kathy-barnette-in-pennsylvania-senate-race/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.256725+00:00",
+    "status": "downloaded",
+    "bytes": 93354,
+    "sha256": "e9f828b10b4d7878128ee2ac26dd411087cc5e5b0e89139da92c3ca1c4997604"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/bc5ed2803238a038aedf.html",
+    "url": "https://www.politifact.com/factchecks/2020/jun/04/facebook-posts/vietnam-memorial-was-not-vandalized-black-lives-ma/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.255361+00:00",
+    "status": "downloaded",
+    "bytes": 555417,
+    "sha256": "e6b8a06be7ec0baf7172f49cf32767bb35455c835266effc2a892d625a174650"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/c30fa8808675a8de719c.html",
+    "url": "https://www.factcheck.org/2020/06/viral-tweet-alert-wasnt-from-antifa/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.253528+00:00",
+    "status": "downloaded",
+    "bytes": 85239,
+    "sha256": "250d44c8662b2bfefb024623c6eed1b623be3965c38cb19ebc4e4840617d7850"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/c6db9393c3a2d9875e41.html",
+    "url": "https://www.factcheck.org/2022/03/ads-attacking-dr-oz/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.257009+00:00",
+    "status": "downloaded",
+    "bytes": 100105,
+    "sha256": "5f8af0bc7e909635b81a9ba9dc2fb7d86b442315eedb8bfd444606aa801e65e0"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/c70dec8283772359266d.html",
+    "url": "https://www.factcheck.org/2020/10/meme-spreads-misinformation-on-presidential-endorsements/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.257238+00:00",
+    "status": "downloaded",
+    "bytes": 89260,
+    "sha256": "5bd407cbaa970baa37f96bd88e9e0b87b9be0618d43fda662096e2e18d9ea154"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/ca73952e86abd85dfb2f.html",
+    "url": "https://www.politifact.com/factchecks/2021/jan/07/donald-trump/trump-clings-fantasy-landslide-victory-egging-supp/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.255858+00:00",
+    "status": "downloaded",
+    "bytes": 564153,
+    "sha256": "59a53613eecbb5b1bf4ba44b195abfd9ccf1560a6ad64303ccf785551b1c87da"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/cd6ef64d6965b5b92e43.html",
+    "url": "https://www.snopes.com/fact-check/protestjobs-hiring-service/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.250467+00:00",
+    "status": "downloaded",
+    "bytes": 669667,
+    "sha256": "9558c6f2f7cc7e480ef566556fb4335b3d21ca530591a30185c1c3d40e39481b"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/e53cd46a2f9c6a348b0b.html",
+    "url": "https://www.factcheck.org/2020/06/officer-charged-in-floyds-death-hasnt-committed-suicide/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.252790+00:00",
+    "status": "downloaded",
+    "bytes": 85608,
+    "sha256": "9da9951cb5d71a317db03b12c69b98471b2a3c7d7910ba7ba40505889505c73a"
+  },
+  {
+    "source": "linked_reviews",
+    "file": "upstream/linked_reviews/f4b1101072df022bf9f4.html",
+    "url": "https://www.politifact.com/factchecks/2020/jun/08/facebook-posts/no-evidence-fire-or-burned-horses-after-truck-driv/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:12:10.253191+00:00",
+    "status": "downloaded",
+    "bytes": 554111,
+    "sha256": "64a9f70f5cf1e92f781a0bbac438bb9f592564fe0c9b3ec3b1f002578760f105"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/README.md",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/README.md",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:15.655344+00:00",
+    "status": "downloaded",
+    "bytes": 12272,
+    "sha256": "573c59f9bdec07aacc192d56e61ec0d414b6522ba16c6899f4eb52caa737ebab"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/annotation_types.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/annotation_types.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.688771+00:00",
+    "status": "downloaded",
+    "bytes": 1570,
+    "sha256": "2eed9feed656f5fe482ec3ec124b08d34c439418446bdc20750b61f4fed4b1fd"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/article_authors.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/article_authors.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.723527+00:00",
+    "status": "downloaded",
+    "bytes": 43200,
+    "sha256": "fd2ad0aa7e475bd6b51d91067757e5a0a056f38e5f3811ca84e74c7b92ffc37c"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/article_media.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/article_media.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.780136+00:00",
+    "status": "downloaded",
+    "bytes": 169791,
+    "sha256": "19e8332a9d0ef37efeea5aea88d4cf718e0ff80de154e7ee1a26095141ee9875"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/articles.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/articles.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.780759+00:00",
+    "status": "downloaded",
+    "bytes": 1012900,
+    "sha256": "6f3e9d182d83c3a3d7cc2e97e9cbec4ba4de0b2ddb40f8e0a1ad2c52194ff31a"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/claims.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/claims.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.844410+00:00",
+    "status": "downloaded",
+    "bytes": 999975,
+    "sha256": "eab13b8050999c9b3ed3b23dd0f0873524de157da7572e75e3bb449f27eb060d"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/discussion_post_authors.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/discussion_post_authors.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.882927+00:00",
+    "status": "downloaded",
+    "bytes": 60033,
+    "sha256": "4a072e7dd292347d9b9a4029d269b925c23256d65c95ba5846a966f1d6e27297"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/discussion_posts.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/discussion_posts.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.976550+00:00",
+    "status": "downloaded",
+    "bytes": 2250576,
+    "sha256": "4f7b927d35c837fee20bca0f7b99c6d09c106d97bfebbce4ade6d47906b84c01"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/entity_annotations.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/entity_annotations.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:15.992468+00:00",
+    "status": "downloaded",
+    "bytes": 313348,
+    "sha256": "2dba10cb7a32203e03a0859be513e89daaf323c12da64c4033e81bef148fe0ac"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/fact_checking_article_media.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/fact_checking_article_media.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.048372+00:00",
+    "status": "downloaded",
+    "bytes": 126852,
+    "sha256": "d75911c976c68ff8410311dd91bf1dd8a901cf405380c088f2ad89cdccfafd3e"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/fact_checking_articles.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/fact_checking_articles.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.107706+00:00",
+    "status": "downloaded",
+    "bytes": 8114785,
+    "sha256": "871be0ef9bd926643c11c5291f6c52af29e27b505bbf6761bd19cbea2f621191"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/feedback_facebook.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/feedback_facebook.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.137640+00:00",
+    "status": "downloaded",
+    "bytes": 167193,
+    "sha256": "9cc9fd9e4bbbc5028730ac199fa9d1f222278d6bf2378a13c23a29b8d1a4aa6b"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/media_types.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/media_types.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.188503+00:00",
+    "status": "downloaded",
+    "bytes": 32,
+    "sha256": "6dfcb569263ef32096d00e3468c57c6fce88dd8fae4d9fa6867d027de9cff19d"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/methods.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/methods.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.217498+00:00",
+    "status": "downloaded",
+    "bytes": 1378,
+    "sha256": "e397495a5a0a9b63a3387a6804eef701110415843321d01b74d7c531475c9f8e"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/relation_annotations.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/relation_annotations.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.239575+00:00",
+    "status": "downloaded",
+    "bytes": 159190,
+    "sha256": "64dbc4aa3ac0e95c37c946610d143612b0ec5ee28a299381dfd0feb28712b5eb"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/source_types.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/source_types.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.282480+00:00",
+    "status": "downloaded",
+    "bytes": 52,
+    "sha256": "4e4001acaceebd747d1656815e0b4958c7f8e9309011dea8956f8d1284a269df"
+  },
+  {
+    "source": "monant_restricted",
+    "file": "upstream/monant_restricted/sample_data/sources.csv",
+    "url": "https://raw.githubusercontent.com/kinit-sk/medical-misinformation-dataset/a3bb84ed7c3a9e7e83e837a277037f0c8726c499/sample_data/sources.csv",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.310941+00:00",
+    "status": "downloaded",
+    "bytes": 24769,
+    "sha256": "14858342e1772fa5758d3132c167504c12867bc2cd89d719204860f488ffb366"
+  },
+  {
+    "source": "politifact_jan6",
+    "file": "upstream/politifact_jan6/roundup.html",
+    "url": "https://www.politifact.com/article/2022/jan/04/jan-6-capitol-attack-year-debunking-false-narrativ/",
+    "role": "reference",
+    "retrieved_at": "2026-11-11T02:06:16.687554+00:00",
+    "status": "downloaded",
+    "bytes": 557838,
+    "sha256": "fb229d5d639c3f9e041013097daf6daa9eff9bbe19dc2ef4518e737bc02e77e6"
+  },
+  {
+    "source": "pubhealth",
+    "file": "upstream/pubhealth/LICENSE",
+    "url": "https://raw.githubusercontent.com/neemakot/Health-Fact-Checking/master/LICENSE",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:16.397462+00:00",
+    "status": "downloaded",
+    "bytes": 1070,
+    "sha256": "a55f7272bbc4a7d69905ed5c13126b9f5eea6a6ce3904a346e61fc5352966447"
+  },
+  {
+    "source": "pubhealth",
+    "file": "upstream/pubhealth/PUBHEALTH.zip",
+    "url": "https://drive.usercontent.google.com/download?id=1eTtRs5cUlBP5dXsx-FTAlmXuB6JQi2qj&export=download",
+    "role": "data",
+    "retrieved_at": "2026-11-11T02:06:16.327119+00:00",
+    "status": "downloaded",
+    "bytes": 24892660,
+    "sha256": "3f0a5541f4a60c09a138a896621402893ce4b3a37060363d9257010c2c27fc3a"
+  },
+  {
+    "source": "pubhealth",
+    "file": "upstream/pubhealth/README.md",
+    "url": "https://raw.githubusercontent.com/neemakot/Health-Fact-Checking/master/README.md",
+    "role": "documentation",
+    "retrieved_at": "2026-11-11T02:06:16.344106+00:00",
+    "status": "downloaded",
+    "bytes": 6655,
+    "sha256": "1294ba503091f8da54e340cfba82c3983767f5552937f05a4803f885925cf332"
+  }
+]

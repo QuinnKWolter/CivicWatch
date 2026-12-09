@@ -5,13 +5,27 @@ CivicWatch legislative speech dump. The default setup uses an isolated Postgres
 cluster on `localhost:55432`, so it does not touch any other Postgres instances
 you may have running on the usual `5432` port.
 
+## Project structure
+
+- `apps/web`: Svelte 5 / SvelteKit frontend with server-side API loaders,
+  reusable visualization components, and routes for people (`who`), places,
+  topics, moments, and methods. Uses the Node adapter for production.
+- `apps/api`: Fastify API under `/api/v1`, using PostgreSQL directly through
+  the `postgres` client. `src/server.ts` contains the endpoints and queries;
+  `src/db/index.ts` configures database connections.
+- `packages/tokens`: shared design tokens.
+- `database/scripts`: SQL for derived exploration views, canonical posts,
+  and interaction networks.
+- `scripts`: launchers, build orchestration, database restore and preparation.
+- `deploy` and `docs`: deployment templates, runbooks, and design documentation.
+
 ## Requirements
 
 - Node.js and pnpm
 - PostgreSQL command line tools on `PATH` (`pg_ctl`, `psql`, `createdb`,
   `dropdb`, `pg_restore`, `pg_isready`, and `initdb`)
 - A local Postgres server or the repo-managed `.postgres-data` cluster
-- A local `.env` file; this repo includes one for the current local dump
+- A local `.env` file, copied from `.env.example`
 
 For a fresh dump restore, use the `db:restore` command below. The runnable
 developer app expects the prepared database:
@@ -236,6 +250,18 @@ states=50
 ## Run
 
 Start the database, API, and Svelte app with one command.
+
+On any supported platform:
+
+```bash
+pnpm run start:local
+```
+
+To reuse an existing PostgreSQL cluster outside this checkout on Linux/macOS,
+set `CIVICWATCH_POSTGRES_DATA_DIR` to its absolute data directory in `.env`.
+Set `CIVICWATCH_POSTGRES_LOG_DIR` to a writable log directory as well. Match
+`DATABASE_URL` and `POSTGRES_PORT` to that cluster. This avoids copying or
+restoring an existing database into the checkout.
 
 On Windows:
 
@@ -504,15 +530,12 @@ passed.
 
 ## Claim Network Data
 
-The Claims page (`/claims`) reads `GET /api/v1/claims`, which does not query
-Postgres yet. It serves `apps/api/src/data/claims-demo.json`, the demo bundle
-from the claim network prototype: the fact-checks are real (Google Fact Check
-API), but the legislators and posts are synthetic, and the page says so. To
-refresh the demo, replace that JSON file with a newer export in the same shape.
+The [local claim review workflow](docs/CLAIM_PIPELINE.md) opens real tweet candidates at `/claims/review`, imports local Ollama judgments, and exports a reviewed selection for the [standalone runner](scripts/claim-pipeline/README.md).
 
-When claim-matched posts land in the database, change only the route in
-`apps/api/src/server.ts` (and `apps/api/src/data/claims.ts`) to build the same
-payload from SQL. The web app needs no changes:
+In a local CivicWatch session, the Claims page (`/claims`) loads the corpus-backed
+network snapshot built by the [claim network builder](docs/CLAIM_PIPELINE.md#populate-the-claims-network).
+For sessions outside local review, the page gets its demo data from `GET /api/v1/claims`.
+Both sources use the same network payload.
 
 ```txt
 clusters[]     clusterId, topic, label, shortLabel,

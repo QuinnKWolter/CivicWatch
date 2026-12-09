@@ -1,0 +1,32 @@
+[
+  {
+    "family": "vaccine_autism",
+    "topic": "Vaccines and public health",
+    "title": "Vaccines cause autism",
+    "cases": [
+      {"id":"1857446346774499600","label":"Refutes the claim","presence":"present","stance":"refutes_reference","reason":"The author explicitly rejects a causal link between vaccines and autism."},
+      {"id":"1219121957112696832","label":"Repost of a correction","presence":"present","stance":"uncertain","reason":"The repost describes a video rejecting the claim. The visible text gives no direct statement by the reposter."},
+      {"id":"1472250379396124672","label":"Off-topic for this claim","presence":"absent","stance":"not_applicable","reason":"The post discusses terminology for vaccine reactions and its use toward autistic people. It supplies no assertion that vaccines cause autism."}
+    ]
+  },
+  {
+    "family": "machines_flipping",
+    "topic": "Elections and January 6",
+    "title": "Dominion machines switched votes from Trump to Biden",
+    "cases": [
+      {"id":"1382790263739801600","label":"Refutes the claim","presence":"present","stance":"refutes_reference","reason":"The post denies that Dominion changed any votes. That denial covers the claimed Trump-to-Biden switch."},
+      {"id":"1335090206882426880","label":"Repost of the allegation","presence":"present","stance":"uncertain","reason":"The visible repost contains the specific Trump-to-Biden allegation. The reposter’s own stance is unclear."},
+      {"id":"1362229553943429120","label":"Off-topic for this claim","presence":"absent","stance":"not_applicable","reason":"The post uses Dominion’s defamation litigation as an analogy and addresses energy policy in Texas."}
+    ]
+  },
+  {
+    "family": "floyd_staged",
+    "topic": "Black Lives Matter and civil rights",
+    "title": "George Floyd’s death was staged",
+    "cases": [
+      {"id":"1268605953647263744","label":"Quotes and refutes the claim","presence":"present","stance":"refutes_reference","reason":"The author repeats the allegation and explicitly describes it as misguided."},
+      {"id":"1268654674678296576","label":"Repost of a reported claim","presence":"present","stance":"uncertain","reason":"The text attributes the allegation to a third party. The reposter’s own stance is unclear."},
+      {"id":"1269697522567544832","label":"Reports on the claim","presence":"present","stance":"neutral","reason":"The headline describes other people’s statements about a hoax and gives no direct verdict on whether the death was staged."}
+    ]
+  }
+]

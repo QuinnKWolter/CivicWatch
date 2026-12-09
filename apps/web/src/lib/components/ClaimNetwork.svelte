@@ -47,9 +47,11 @@
     initialClaim?: string | null;
     initialLid?: string | null;
     initialPeriod?: string | null;
+    focused?: boolean;
+    corpusNetwork?: boolean;
   }
 
-  let { data, initialClaim = null, initialLid = null, initialPeriod = null }: Props = $props();
+  let { data, initialClaim = null, initialLid = null, initialPeriod = null, focused = false, corpusNetwork = false }: Props = $props();
 
   const uid = $props.id();
   const PARTY_CLASS: Record<PartyCode, string> = {
@@ -85,8 +87,10 @@
   let layout = $state<Layout>('top');
   let party = $state<PartyCode | null>(null);
   let edge = $state<{ key: string; clusterId: string; lid: string } | null>(null);
-  let includeNeutral = $state(false);
+  let includeNeutral = $state(untrack(() => corpusNetwork));
   let showAllLegislators = $state(false);
+  let detail = $state<'posts' | 'evidence' | 'people'>('evidence');
+  let search = $state('');
 
   let graphCard = $state<HTMLElement | null>(null);
   let edgeSection = $state<HTMLElement | null>(null);
@@ -101,7 +105,7 @@
   const claimTally = $derived(tally(claimPosts));
   const claimPeriodLabel = $derived(periodLabel(period, allLabel));
 
-  const legPeriod = $derived(legScope === 'period' ? period : 'all');
+  const legPeriod = $derived(focused || legScope === 'period' ? period : 'all');
   const legPosts = $derived(lid ? filterPosts(data.posts, { lid, period: legPeriod, includeNeutral }) : []);
   const legTally = $derived(tally(legPosts));
 
@@ -110,7 +114,7 @@
       ? data.posts.filter((post) => post.clusterId === clusterId)
       : data.posts.filter((post) => post.lid === lid)
   );
-  const periods = $derived(periodOptions(periodBase, allLabel));
+  const periods = $derived(periodOptions(focused ? periodBase.filter((post) => includeNeutral || post.stance !== 'neutral') : periodBase, allLabel));
   const periodMissing = $derived(
     period !== 'all' && ![...periods.years, ...periods.months].some((option) => option.value === period)
   );
@@ -149,7 +153,11 @@
   );
   const edgeParty = $derived(edge ? partyCode(legislators.get(edge.lid)?.party) : 'U');
 
-  const visibleRows = $derived(showAllLegislators ? claimRows : claimRows.slice(0, TOP_N));
+  const scopedRows = $derived(focused && party ? claimRows.filter((row) => row.party === party) : claimRows);
+  const scopedTally = $derived(focused && party ? tally(claimPosts.filter((post) => partyCode(legislators.get(post.lid)?.party) === party)) : claimTally);
+  const activeTally = $derived(view === 'legislator' ? legTally : scopedTally);
+  const searchedRows = $derived(scopedRows.filter((row) => `${row.name} ${row.state ?? ''}`.toLowerCase().includes(search.toLowerCase())));
+  const visibleRows = $derived(focused ? searchedRows : showAllLegislators ? claimRows : claimRows.slice(0, TOP_N));
 
   function scrollTo(element: HTMLElement | null) {
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -181,6 +189,8 @@
     party = null;
     edge = null;
     showAllLegislators = false;
+    search = '';
+    detail = 'evidence';
     syncUrl();
   }
 
@@ -188,6 +198,7 @@
     view = 'legislator';
     lid = next;
     edge = null;
+    detail = 'posts';
     syncUrl();
   }
 
@@ -221,12 +232,14 @@
   async function openEdge(node: GraphNode) {
     if (!node.lid || !node.clusterId) return;
     edge = { key: node.key, clusterId: node.clusterId, lid: node.lid };
+    detail = 'posts';
     await tick();
     scrollTo(edgeSection);
   }
 
   async function showMoreLegislators() {
     showAllLegislators = true;
+    detail = 'people';
     await tick();
     scrollTo(legislatorSection);
   }
@@ -254,7 +267,21 @@
   const postText = (text: string) => text.replace(/^RT @[A-Za-z0-9_]+: /, '');
 </script>
 
-<div class="claim-network">
+<div class="claim-network" class:focused>
+  {#if focused}
+    <label class="claim-select">
+      <span>Explore a claim</span>
+      <select value={clusterId} onchange={(event) => openClaim(event.currentTarget.value)}>
+        {#each topics as group (group.topic)}
+          <optgroup label={group.topic}>
+            {#each group.clusters as item (item.clusterId)}
+              <option value={item.clusterId}>{item.shortLabel}</option>
+            {/each}
+          </optgroup>
+        {/each}
+      </select>
+    </label>
+  {:else}
   <section class="card picker" aria-label="Choose a claim">
     {#each topics as group, index (group.topic)}
       <div class="picker-row">
@@ -273,6 +300,7 @@
       </div>
     {/each}
   </section>
+  {/if}
 
   <div class="split">
     <section class="card graph-card" bind:this={graphCard} tabindex="-1" aria-label="Claim network">
@@ -282,6 +310,7 @@
           {view === 'legislator' ? cluster?.shortLabel : 'All parties'}
         </button>
       {/if}
+      {#if !focused}
       {#if view === 'legislator'}
         <PanelHeader
           eyebrow="Claim network"
@@ -297,11 +326,26 @@
           eyebrow="Claim network"
           title={party ? `${PARTY_PLURAL[party]} who posted about this claim` : 'Legislators who posted about this claim'}
           caption="Select a legislator to see their other claims, or a line to read the posts."
-          count={claimRows.length}
+          count={focused ? scopedRows.length : claimRows.length}
           countLabel="legislators"
           countSingular="legislator"
           compact
         />
+      {/if}
+      {/if}
+      {#if focused}
+        <div class="focus-summary" aria-live="polite">
+          <h3>{view === 'legislator' ? legislator?.name : cluster?.label}</h3>
+          <p>{view === 'legislator' ? `${PARTY_NAME[legislatorParty]} · ${legislator?.state ?? ''}` : cluster?.topic} · {periodLabel(view === 'legislator' ? legPeriod : period, allLabel)}</p>
+          <div class="summary-counts">
+            <span><strong>{activeTally.n}</strong> posts ({activeTally.retweets} retweets)</span>
+            <span><strong>{view === 'legislator' ? graph.nodes.length : scopedRows.length}</strong> {view === 'legislator' ? 'claims' : 'people'}</span>
+            <span><strong>{activeTally.spread}</strong> spreading</span>
+            <span><strong>{activeTally.debunk}</strong> debunking</span>
+            {#if includeNeutral}<span><strong>{activeTally.neutral}</strong> neutral</span>{/if}
+          </div>
+        </div>
+        <p class="hint">Select a person to explore their claims. Select a line to read the posts.</p>
       {/if}
       <div class="graph-tools">
         <label class="tool">
@@ -335,7 +379,7 @@
               </button>
             </div>
           </div>
-        {:else if period !== 'all'}
+        {:else if !focused && period !== 'all'}
           <div class="tool">
             <span id={`${uid}-scope`}>Posts:</span>
             <div class="segmented" role="group" aria-labelledby={`${uid}-scope`}>
@@ -350,7 +394,7 @@
         {/if}
         <label class="tool check">
           <input type="checkbox" checked={includeNeutral} onchange={(event) => setNeutral(event.currentTarget.checked)} />
-          Neutral posts
+          {corpusNetwork ? 'Mentions and reposts' : 'Neutral posts'}
         </label>
       </div>
       <ClaimNetworkGraph
@@ -363,6 +407,7 @@
           : { kind: 'claim', label: cluster?.label ?? '' }}
         selectedKey={edge?.key ?? null}
         showNeutral={includeNeutral}
+        neutralLabel={corpusNetwork ? 'Mentions and reposts' : 'Neutral'}
         onnode={handleNode}
         onedge={handleEdge}
         onmore={showMoreLegislators}
@@ -370,6 +415,15 @@
     </section>
 
     <aside class="card side" aria-label="Claim details">
+      {#if focused}
+        <div class="detail-switch" role="group" aria-label="Details to explore">
+          <button type="button" class:active={detail === 'posts'} aria-pressed={detail === 'posts'} onclick={() => detail = 'posts'}>Posts{edge ? ` (${edgePosts.length})` : ''}</button>
+          <button type="button" class:active={detail === 'evidence'} aria-pressed={detail === 'evidence'} onclick={() => detail = 'evidence'}>Fact-checks</button>
+          {#if view === 'claim'}<button type="button" class:active={detail === 'people'} aria-pressed={detail === 'people'} onclick={() => detail = 'people'}>People ({scopedRows.length})</button>{/if}
+        </div>
+        <p class="detail-scope">{view === 'legislator' ? legislator?.name : cluster?.shortLabel}{party && view === 'claim' ? ` · ${PARTY_PLURAL[party]}` : ''}</p>
+      {/if}
+      {#if !focused}
       {#if view === 'claim' && cluster}
         <div aria-live="polite">
           <PanelHeader eyebrow={`Claim · ${cluster.topic}`} title={cluster.label} caption={claimPeriodLabel} compact />
@@ -379,7 +433,7 @@
           <dt>Posts</dt><dd>{claimTally.n} ({claimTally.retweets} retweets)</dd>
           {#each STANCES as stance (stance)}
             {#if stance !== 'neutral' || includeNeutral}
-              <dt>{STANCE_LABEL[stance]}</dt><dd>{claimTally[stance]}</dd>
+              <dt>{corpusNetwork && stance === 'neutral' ? 'Mentions and reposts' : STANCE_LABEL[stance]}</dt><dd>{claimTally[stance]}</dd>
             {/if}
           {/each}
           {#each PARTY_ORDER as code (code)}
@@ -403,7 +457,7 @@
           <dt>Posts</dt><dd>{legTally.n} ({legTally.retweets} retweets)</dd>
           {#each STANCES as stance (stance)}
             {#if stance !== 'neutral' || includeNeutral}
-              <dt>{STANCE_LABEL[stance]}</dt><dd>{legTally[stance]}</dd>
+              <dt>{corpusNetwork && stance === 'neutral' ? 'Mentions and reposts' : STANCE_LABEL[stance]}</dt><dd>{legTally[stance]}</dd>
             {/if}
           {/each}
         </dl>
@@ -412,7 +466,9 @@
         {/if}
       {/if}
 
-      {#if edge}
+      {/if}
+
+      {#if (!focused || detail === 'posts') && edge}
         {@const edgeCluster = clusters.get(edge.clusterId)}
         <section class="section" bind:this={edgeSection} aria-labelledby={`${uid}-edge`}>
           <div class="section-head">
@@ -428,31 +484,41 @@
             {#each edgePosts as post (post.postId)}
               <li>
                 <p class="post-meta">
-                  <span class={`stance ${post.stance}`}>{STANCE_LABEL[post.stance]}</span>
+                  <span class={`stance ${post.stance}`}>{corpusNetwork && post.isRetweet ? 'Stance unclear' : STANCE_LABEL[post.stance]}</span>
                   <time datetime={post.date}>{dateText(post.date)}</time>
                   <span>{post.isRetweet ? `Retweet of ${post.retweetOf ?? 'another account'}` : 'Own post'}</span>
                 </p>
                 <p class="post-text">{postText(post.text)}</p>
+                {#if corpusNetwork && /^\d+$/.test(post.postId)}
+                  <a href={'https://x.com/i/web/status/' + post.postId} rel="noreferrer">Original post</a>
+                {/if}
               </li>
             {/each}
           </ul>
         </section>
-      {:else if view === 'legislator'}
+      {:else if (!focused && view === 'legislator') || (focused && detail === 'posts')}
         <p class="hint">Select a line to read the posts. Select a claim to see everyone who posted about it.</p>
       {/if}
 
       {#if view === 'claim' && cluster}
+        {#if !focused || detail === 'evidence'}
+        {#if focused}<p class="hint">Published reviews for this claim cluster, across all dates. {#if !corpusNetwork}These do not verify the simulated posts.{/if}</p>{/if}
         {#key cluster.clusterId}
           <FactCheckList factChecks={cluster.factChecks} />
         {/key}
+        {/if}
 
-        {#if claimRows.length}
+        {#if (!focused || detail === 'people') && (focused || claimRows.length)}
           <section class="section" bind:this={legislatorSection} aria-labelledby={`${uid}-legislators`}>
             <h3 id={`${uid}-legislators`}>
-              {showAllLegislators || claimRows.length <= TOP_N
+              {focused ? `People (${scopedRows.length})` : showAllLegislators || claimRows.length <= TOP_N
                 ? `All ${claimRows.length} legislators`
                 : `Top legislators (${claimRows.length} in total)`}
             </h3>
+            {#if focused}
+              <label class="people-search">Find a person<input type="search" bind:value={search} placeholder="Name or state" /></label>
+              {#if !visibleRows.length}<p class="hint">No people match these filters.</p>{/if}
+            {/if}
             <ul class="legislators">
               {#each visibleRows as row (row.lid)}
                 <li>
@@ -465,17 +531,38 @@
                 </li>
               {/each}
             </ul>
-            {#if !showAllLegislators && claimRows.length > TOP_N}
+            {#if !focused && !showAllLegislators && claimRows.length > TOP_N}
               <button type="button" class="more" onclick={() => (showAllLegislators = true)}>Show all {claimRows.length}</button>
             {/if}
           </section>
         {/if}
+      {/if}
+      {#if focused && view === 'legislator' && detail === 'evidence'}
+        <h3>Choose a claim to read its fact-checks</h3>
+        <p class="hint">Each claim has its own published reviews. Select a claim in the graph to explore the evidence.</p>
       {/if}
     </aside>
   </div>
 </div>
 
 <style>
+  .claim-select { display: flex; align-items: center; gap: 14px; margin: 0; font-size: .85rem; font-weight: 600; }
+  .claim-select select { width: min(100%, 420px); margin: 0; }
+  .focus-summary { padding: 0 0 14px; margin-bottom: 12px; border-bottom: 1px solid var(--color-rule); }
+  .focus-summary h3 { margin: 0; font-size: 1.2rem; }
+  .focus-summary p, .detail-scope { margin: 5px 0 12px; color: var(--color-mute); font-size: .8rem; }
+  .summary-counts { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: .8rem; }
+  .summary-counts strong { font-family: var(--type-mono); }
+  .detail-switch { display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 12px; }
+  .detail-switch button { flex: 1; min-height: 40px; padding: 6px 8px; margin: 0; font-size: .8rem; box-shadow: none; }
+  .detail-switch button.active { color: var(--color-seal); border-color: var(--color-seal); background: var(--color-elevated); }
+  .people-search { font-size: .8rem; }
+  .people-search input { margin-top: 6px; }
+  .focused .side { max-height: 720px; overflow-y: auto; }
+  .focused .posts, .focused .legislators { max-height: none; overflow: visible; }
+  @media (max-width: 900px) { .focused .side { max-height: none; } }
+  @media (max-width: 640px) { .claim-select { align-items: stretch; flex-direction: column; gap: 5px; } }
+
   .claim-network {
     display: grid;
     gap: 12px;
